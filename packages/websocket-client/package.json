@@ -1,6 +1,9 @@
 {
   "name": "@patternplate/websocket-client",
   "version": "3.2.5",
+  "bugs": {
+    "url": "https://github.com/patternplate/patternplate/issues"
+  },
   "description": "Websocket client with automatic retries",
   "scripts": {
     "deps": "dependency-check . --missing && dependency-check . --extra --no-dev"
